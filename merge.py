@@ -78,10 +78,3 @@ print(
 print(
     f"IPS moyen des collèges REP+ / sans lycée dans la commune / commune de moins de 10 000 habitants : {ips_moy_rep_plus} {ips_moy_ss_lycee} {ips_moy_moins10k}"
 )
-
-# print("\ncollege\n", college.iloc[0])  # uai /
-# print("\nannuaire\n", annuaire.iloc[0])  #  / identifiant_de_l_etablissement / code_commune
-# print("\npopulation\n", population.iloc[0])  # / code_commune
-# print("\nlyces\n", lyces.iloc[0])  # /code_insee_de_la_commune
-
-# print(annuaire["identifiant_de_l_etablissement"].value_counts().sort_values(ascending=False))
